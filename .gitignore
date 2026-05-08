@@ -1,0 +1,15 @@
+# MacOS stuff
+.DS_Store
+
+# Compiled binaries
+tpp
+
+# Compiled Object files
+*.o
+build/
+strategies/bin/
+scripts/__pycache__/
+
+
+__pycache__/
+.vscode/
